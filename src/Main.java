@@ -5,8 +5,10 @@ public class Main {
         for (int i = 1; i <= 20; i++) {
             if (i % 2 == 0) {
                 System.out.println("es par "+i);
+                System.out.println();
             }else {
                 System.out.println("es impar "+i);
+                System.out.println();
             }
         }
 }
